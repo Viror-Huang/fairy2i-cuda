@@ -1,0 +1,16 @@
+phase-code multi-layer runtime lab
+gpu=NVIDIA H20 cc=9.0 sms=78
+workload=small8 layers=8 shape=1024x1024 packed=8.06MiB policy=warp_row2_ilp4x4
+system device_kernels=8 eager_host_launches=8 graph_host_launches=1
+verify graph_vs_eager max_abs=0 peak_rel=0 status=PASS
+mode          median_ms   min_ms   p95_ms   max_ms   wall_ms
+eager             0.0582   0.0578   0.0585   0.0592   0.0553
+cuda_graph        0.0524   0.0521   0.0528   0.0532   0.0499
+graph_speedup event=1.111x wall=1.108x
+workload=square4 layers=4 shape=4096x4096 packed=64.50MiB policy=warp_row2_ilp4x4_sk2
+system device_kernels=8 eager_host_launches=8 graph_host_launches=1
+verify graph_vs_eager max_abs=0 peak_rel=0 status=PASS
+mode          median_ms   min_ms   p95_ms   max_ms   wall_ms
+eager             0.2797   0.2787   0.2803   0.2811   0.2780
+cuda_graph        0.2746   0.2739   0.2752   0.2761   0.2721
+graph_speedup event=1.019x wall=1.022x

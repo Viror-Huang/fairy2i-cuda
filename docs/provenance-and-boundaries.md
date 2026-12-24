@@ -44,9 +44,9 @@ ecosystem:
 - `PKU-DS-LAB/FairyR1-32B`: public 32B checkpoint with compatible dimensions,
   used only for shape and throughput experiments after conversion.
 
-The original internal `FairyDS1-32B-2bit-math` weights were not obtained. Any
-statement about their exact numerical quality remains a historical private
-result, not a public reproduction.
+The original internal 32B QAT weights were not obtained. Any statement about
+their exact numerical quality remains a historical private result, not a public
+reproduction.
 
 ## Personal Scope Statement
 

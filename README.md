@@ -122,8 +122,7 @@ python3 scripts/summarize_bench.py benchmarks/run.log
 - The Fairy2i algorithm and original `llama.cpp` work are not claimed as my
   invention. My contribution was second-stage CUDA/runtime optimization and
   verification on top of the original implementation.
-- The original 32B QAT weights (`FairyDS1-32B-2bit-math`) were private and are
-  not redistributed here.
+- The original 32B QAT weights were private and are not redistributed here.
 - The H20 runs used public surrogate models to test the real CUDA path,
   correctness, and cross-architecture behavior. They do not prove that the
   original RTX 4090 QAT quality result can be reproduced on H20.
@@ -131,3 +130,7 @@ python3 scripts/summarize_bench.py benchmarks/run.log
   assistant (`Co-authored-by: Cursor`). I should be able to explain every
   design decision, kernel dataflow, benchmark result, and failed experiment in
   an interview.
+
+## License
+
+MIT License. See `LICENSE`.

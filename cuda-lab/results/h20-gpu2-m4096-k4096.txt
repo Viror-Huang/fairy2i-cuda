@@ -1,0 +1,29 @@
+phase-code complex GEMV CUDA lab
+gpu=NVIDIA H20 cc=9.0 sms=78 cuda_runtime=13020 cuda_driver=13020
+shape=4096x4096 packed=16.12MiB warmup=20 iters=300 seed=539365913
+verify variant=row_scalar max_abs=0.000900268555 peak_rel=5.94753988e-06 status=PASS
+verify variant=warp_scalar max_abs=7.62939453e-05 peak_rel=5.04028803e-07 status=PASS
+verify variant=warp_vec4 max_abs=7.2479248e-05 peak_rel=4.78827363e-07 status=PASS
+verify variant=warp_row2 max_abs=7.62939453e-05 peak_rel=5.04028803e-07 status=PASS
+verify variant=warp_row4 max_abs=7.62939453e-05 peak_rel=5.04028803e-07 status=PASS
+verify variant=warp_row2_occ5 max_abs=7.62939453e-05 peak_rel=5.04028803e-07 status=PASS
+verify variant=warp_row2_ilp2 max_abs=4.95910645e-05 peak_rel=3.27618722e-07 status=PASS
+verify variant=warp_row2_ilp4 max_abs=3.43322754e-05 peak_rel=2.26812961e-07 status=PASS
+verify variant=warp_row2_ilp4o4 max_abs=3.43322754e-05 peak_rel=2.26812961e-07 status=PASS
+verify variant=warp_row2_ilp4x4 max_abs=3.43322754e-05 peak_rel=2.26812961e-07 status=PASS
+verify variant=warp_row2_ilp4x4_sk2 max_abs=2.47955322e-05 peak_rel=1.63809361e-07 status=PASS
+verify variant=warp_row2_ilp4x4_sk4 max_abs=2.28881836e-05 peak_rel=1.51208641e-07 status=PASS
+benchmark warm-cache logical packed bytes=16908288
+variant                    median_ms   min_ms   p95_ms   max_ms    GB/s
+row_scalar                    0.3843   0.3825   0.3855   0.3874    44.0  speedup=1.00x
+warp_scalar                   0.1251   0.1246   0.1253   0.1259   135.2  speedup=3.07x
+warp_vec4                     0.1234   0.1230   0.1237   0.1253   137.0  speedup=3.11x
+warp_row2                     0.0778   0.0773   0.0782   0.0789   217.4  speedup=4.94x
+warp_row4                     0.0768   0.0764   0.0774   0.0782   220.1  speedup=5.00x
+warp_row2_occ5                0.0790   0.0785   0.0796   0.0802   213.9  speedup=4.86x
+warp_row2_ilp2                0.0785   0.0780   0.0790   0.0802   215.5  speedup=4.90x
+warp_row2_ilp4                0.0770   0.0763   0.0774   0.0783   219.7  speedup=4.99x
+warp_row2_ilp4o4              0.0798   0.0794   0.0802   0.0814   211.9  speedup=4.82x
+warp_row2_ilp4x4              0.0763   0.0759   0.0766   0.0772   221.7  speedup=5.04x
+warp_row2_ilp4x4_sk2          0.0695   0.0692   0.0697   0.0698   243.3  speedup=5.53x
+warp_row2_ilp4x4_sk4          0.0700   0.0698   0.0703   0.0719   241.6  speedup=5.49x

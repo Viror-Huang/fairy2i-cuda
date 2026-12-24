@@ -1,0 +1,38 @@
+phase-code shared-weight request scheduler lab
+gpu=NVIDIA H20 cc=9.0 sms=78
+model layers=8 shape=1024x1024 packed_weights=8.06MiB request_buffers=3.00MiB
+scheduler shared_weights=1 max_requests=8 per_request_graphs=1 graph_nodes=8
+verify graph_vs_eager requests=8 worst_max_abs=0 status=PASS
+verify pinned_io_pipeline requests=8 worst_max_abs=0 status=PASS
+requests  sequential_ms  concurrent_ms  seq_req_per_s  conc_req_per_s  speedup
+       1         0.0570         0.0569        17545.7         17566.0    1.001x
+       2         0.1087         0.0834        18397.7         23994.3    1.304x
+       4         0.2115         0.1298        18910.7         30826.9    1.630x
+       8         0.4173         0.2459        19169.3         32539.8    1.697x
+burst_queue: jobs=64 per-job graph + pinned H2D/D2H, bounded slots
+concurrency  total_ms  req_per_s  p50_latency_ms  p95_latency_ms  speedup  worst_error
+          1    4.0358    15858.1          2.0469          3.8871    1.000x             0
+          2    2.8233    22668.3          1.4384          2.6990    1.429x             0
+          4    2.0131    31791.5          1.0592          1.9496    2.005x             0
+          8    1.9082    33538.9          1.0117          1.8859    2.115x             0
+verify burst_queue jobs=64 status=PASS
+open_loop: jobs=128 continuous fixed-arrival in-process scheduler
+load_sweep concurrency=8
+offered_req_s  achieved_req_s  p50_latency_ms  p95_latency_ms  max_queue  worst_error
+      10000.0         10002.3          0.1411          0.1444          0             0
+      20000.0         19851.5          0.0975          0.1440          0             0
+      28571.4         28123.5          0.1217          0.1592          0             0
+      33333.3         32493.6          0.1720          0.2327          0             0
+concurrency_sweep offered_req_s=20000 interval_us=50
+concurrency  achieved_req_s  p50_latency_ms  p95_latency_ms  max_queue  worst_error
+          1         12264.6          3.1972          3.9939         64             0
+          2         19735.8          0.1344          0.1840          2             0
+          4         19855.5          0.0958          0.1434          0             0
+          8         19857.7          0.0955          0.1434          0             0
+verify open_loop jobs=128 status=PASS
+pinned_io_batch: H2D + graph + D2H per request
+requests  sequential_ms  concurrent_ms  seq_req_per_s  conc_req_per_s  speedup
+       1         0.0635         0.0624        15758.2         16024.1    1.017x
+       2         0.1360         0.0958        14707.3         20870.5    1.419x
+       4         0.2774         0.1415        14417.8         28269.0    1.961x
+       8         0.5307         0.2617        15074.4         30570.3    2.028x

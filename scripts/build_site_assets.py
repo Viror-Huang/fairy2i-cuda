@@ -25,15 +25,12 @@ PAPER = "#ffffff"
 
 
 def load_font(size: int, bold: bool = False) -> ImageFont.FreeTypeFont:
-    runtime = Path(
-        "/Users/hym/.cache/codex-runtimes/codex-primary-runtime/dependencies/"
-        "native/libreoffice-headless/libreoffice/LibreOfficeDev.app/Contents/"
-        "Resources/fonts/truetype"
-    )
     candidates = [
-        runtime / ("NotoSans-Bold.ttf" if bold else "NotoSans-Regular.ttf"),
         Path("/System/Library/Fonts/Supplemental/Arial Bold.ttf" if bold else
              "/System/Library/Fonts/Supplemental/Arial.ttf"),
+        Path("/Library/Fonts/Arial Bold.ttf" if bold else "/Library/Fonts/Arial.ttf"),
+        Path("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf" if bold else
+             "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"),
     ]
     for candidate in candidates:
         if candidate.is_file():

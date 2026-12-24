@@ -7,7 +7,7 @@ collaboration. These RTX 4090 results are historical and were not rerun on H20
 or in this standalone repository.
 
 - GPU: NVIDIA GeForce RTX 4090
-- Model: `FairyDS1-32B-2bit-math.tile64_v3.bf16-normal.codes4.gguf`
+- Model: private Fairy2i 32B QAT checkpoint (not redistributed)
 - Model footprint: about 17 GB
 - Launch: `-ngl 999`, warmed up on the same GPU
 - Starting point: `pp512` about 1200-1300 t/s
