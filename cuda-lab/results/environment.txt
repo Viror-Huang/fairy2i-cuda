@@ -1,0 +1,5 @@
+utc=2026-12-19T23:53:07Z
+host=<redacted> cuda_visible_devices=2 cuda_arch=sm_90
+2, NVIDIA H20, 595.58.03, 97871 MiB, 0 %, 0 MiB
+Cuda compilation tools, release 13.2, V13.2.78
+Build cuda_13.2.r13.2/compiler.37668154_0

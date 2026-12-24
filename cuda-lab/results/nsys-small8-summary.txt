@@ -1,0 +1,21 @@
+Generating SQLite file results/nsys-small8.sqlite from results/nsys-small8.nsys-rep
+Processing [results/nsys-small8.sqlite] with [/usr/local/cuda-13.2/nsight-systems-2025.6.3/host-linux-x64/reports/cuda_api_sum.py]... 
+
+ ** CUDA API Summary (cuda_api_sum):
+
+ Time (%)  Total Time (ns)  Num Calls  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)           Name         
+ --------  ---------------  ---------  --------  --------  --------  --------  -----------  ----------------------
+     51.9          169,036          8  21,129.5  10,572.5     9,509    89,122     27,620.7  cudaLaunchKernel      
+     23.2           75,473          2  37,736.5  37,736.5    22,361    53,112     21,744.2  cudaStreamSynchronize 
+     20.6           67,160          1  67,160.0  67,160.0    67,160    67,160          0.0  cudaGraphLaunch_v10000
+      2.9            9,310          1   9,310.0   9,310.0     9,310     9,310          0.0  cuProfilerStart       
+      1.4            4,504          8     563.0     355.5       329     1,771        496.3  cuKernelGetName       
+
+Processing [results/nsys-small8.sqlite] with [/usr/local/cuda-13.2/nsight-systems-2025.6.3/host-linux-x64/reports/cuda_gpu_kern_sum.py]... 
+
+ ** CUDA GPU Kernel Summary (cuda_gpu_kern_sum):
+
+ Time (%)  Total Time (ns)  Instances  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)                                                  Name                                                
+ --------  ---------------  ---------  --------  --------  --------  --------  -----------  ----------------------------------------------------------------------------------------------------
+    100.0           97,825         16   6,114.1   6,112.0     6,048     6,241         56.8  <unnamed>::gemv_warp_row2_ilp4_x4(<unnamed>::KernelLayer, const phase_lab::Complex *, phase_lab::Co…
+

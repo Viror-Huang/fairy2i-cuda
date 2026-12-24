@@ -1,0 +1,22 @@
+Generating SQLite file results/nsys-square4.sqlite from results/nsys-square4.nsys-rep
+Processing [results/nsys-square4.sqlite] with [/usr/local/cuda-13.2/nsight-systems-2025.6.3/host-linux-x64/reports/cuda_api_sum.py]... 
+
+ ** CUDA API Summary (cuda_api_sum):
+
+ Time (%)  Total Time (ns)  Num Calls  Avg (ns)   Med (ns)   Min (ns)  Max (ns)  StdDev (ns)           Name         
+ --------  ---------------  ---------  ---------  ---------  --------  --------  -----------  ----------------------
+     62.8          502,419          2  251,209.5  251,209.5   229,427   272,992     30,805.1  cudaStreamSynchronize 
+     25.5          204,427          8   25,553.4   10,923.5     9,234   122,835     39,438.9  cudaLaunchKernel      
+      9.9           78,954          1   78,954.0   78,954.0    78,954    78,954          0.0  cudaGraphLaunch_v10000
+      1.2            9,910          1    9,910.0    9,910.0     9,910     9,910          0.0  cuProfilerStart       
+      0.6            4,859          8      607.4      359.5       341     2,090        607.3  cuKernelGetName       
+
+Processing [results/nsys-square4.sqlite] with [/usr/local/cuda-13.2/nsight-systems-2025.6.3/host-linux-x64/reports/cuda_gpu_kern_sum.py]... 
+
+ ** CUDA GPU Kernel Summary (cuda_gpu_kern_sum):
+
+ Time (%)  Total Time (ns)  Instances  Avg (ns)  Med (ns)  Min (ns)  Max (ns)  StdDev (ns)                                                  Name                                                
+ --------  ---------------  ---------  --------  --------  --------  --------  -----------  ----------------------------------------------------------------------------------------------------
+     98.4          529,793          8  66,224.1  66,080.0    65,920    67,105        397.4  void <unnamed>::gemv_warp_row2_ilp4x4_splitk<(int)2>(<unnamed>::KernelLayer, const phase_lab::Compl…
+      1.6            8,512          8   1,064.0   1,040.0       992     1,248         88.5  void <unnamed>::reduce_split_k<(int)2>(const phase_lab::Complex *, phase_lab::Complex *, int)       
+

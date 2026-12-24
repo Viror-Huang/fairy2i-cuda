@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+models/
+*.gguf
+*.safetensors
+build*/
+benchmarks/*.log
+cuda-lab/phase_gemv_cpu
+cuda-lab/phase_gemv_lab
+cuda-lab/phase_runtime_lab
+cuda-lab/phase_scheduler_lab
+cuda-lab/results/*.nsys-rep
+cuda-lab/results/*.sqlite
+cuda-lab/results/nsys-*-run.txt

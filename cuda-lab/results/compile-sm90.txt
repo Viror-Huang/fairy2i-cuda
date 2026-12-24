@@ -1,0 +1,72 @@
+nvcc -O3 -std=c++17 -arch=sm_90 -lineinfo --ptxas-options=-v -o phase_gemv_lab phase_gemv.cu
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main14reduce_split_kILi4EEEvPKN9phase_lab7ComplexEPS2_i' for 'sm_90'
+ptxas info    : Function properties for _ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main14reduce_split_kILi4EEEvPKN9phase_lab7ComplexEPS2_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers, used 0 barriers
+ptxas info    : Compile time = 3.394 ms
+ptxas info    : Compiling entry function '_ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main28gemv_warp_row2_ilp4x4_splitkILi4EEEvNS_11KernelLayerEPKN9phase_lab7ComplexEPS3_' for 'sm_90'
+ptxas info    : Function properties for _ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main28gemv_warp_row2_ilp4x4_splitkILi4EEEvNS_11KernelLayerEPKN9phase_lab7ComplexEPS3_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 73 registers, used 0 barriers
+ptxas info    : Compile time = 54.277 ms
+ptxas info    : Compiling entry function '_ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main14reduce_split_kILi2EEEvPKN9phase_lab7ComplexEPS2_i' for 'sm_90'
+ptxas info    : Function properties for _ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main14reduce_split_kILi2EEEvPKN9phase_lab7ComplexEPS2_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 0 barriers
+ptxas info    : Compile time = 1.490 ms
+ptxas info    : Compiling entry function '_ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main28gemv_warp_row2_ilp4x4_splitkILi2EEEvNS_11KernelLayerEPKN9phase_lab7ComplexEPS3_' for 'sm_90'
+ptxas info    : Function properties for _ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main28gemv_warp_row2_ilp4x4_splitkILi2EEEvNS_11KernelLayerEPKN9phase_lab7ComplexEPS3_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 73 registers, used 0 barriers
+ptxas info    : Compile time = 52.203 ms
+ptxas info    : Compiling entry function '_ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main18gemv_warp_row2_ilpILi4EEEvNS_11KernelLayerEPKN9phase_lab7ComplexEPS3_' for 'sm_90'
+ptxas info    : Function properties for _ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main18gemv_warp_row2_ilpILi4EEEvNS_11KernelLayerEPKN9phase_lab7ComplexEPS3_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 80 registers, used 0 barriers
+ptxas info    : Compile time = 49.673 ms
+ptxas info    : Compiling entry function '_ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main18gemv_warp_row2_ilpILi2EEEvNS_11KernelLayerEPKN9phase_lab7ComplexEPS3_' for 'sm_90'
+ptxas info    : Function properties for _ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main18gemv_warp_row2_ilpILi2EEEvNS_11KernelLayerEPKN9phase_lab7ComplexEPS3_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 79 registers, used 0 barriers
+ptxas info    : Compile time = 49.627 ms
+ptxas info    : Compiling entry function '_ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main19gemv_warp_row_groupILi4EEEvNS_11KernelLayerEPKN9phase_lab7ComplexEPS3_' for 'sm_90'
+ptxas info    : Function properties for _ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main19gemv_warp_row_groupILi4EEEvNS_11KernelLayerEPKN9phase_lab7ComplexEPS3_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 100 registers, used 0 barriers
+ptxas info    : Compile time = 115.012 ms
+ptxas info    : Compiling entry function '_ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main19gemv_warp_row_groupILi2EEEvNS_11KernelLayerEPKN9phase_lab7ComplexEPS3_' for 'sm_90'
+ptxas info    : Function properties for _ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main19gemv_warp_row_groupILi2EEEvNS_11KernelLayerEPKN9phase_lab7ComplexEPS3_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 0 barriers
+ptxas info    : Compile time = 45.762 ms
+ptxas info    : Compiling entry function '_ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main22gemv_warp_row2_ilp4_x4ENS_11KernelLayerEPKN9phase_lab7ComplexEPS2_' for 'sm_90'
+ptxas info    : Function properties for _ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main22gemv_warp_row2_ilp4_x4ENS_11KernelLayerEPKN9phase_lab7ComplexEPS2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 78 registers, used 0 barriers
+ptxas info    : Compile time = 51.843 ms
+ptxas info    : Compiling entry function '_ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main24gemv_warp_row2_ilp4_occ4ENS_11KernelLayerEPKN9phase_lab7ComplexEPS2_' for 'sm_90'
+ptxas info    : Function properties for _ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main24gemv_warp_row2_ilp4_occ4ENS_11KernelLayerEPKN9phase_lab7ComplexEPS2_
+    48 bytes stack frame, 44 bytes spill stores, 44 bytes spill loads
+ptxas info    : Used 64 registers, used 0 barriers, 48 bytes cumulative stack size
+ptxas info    : Compile time = 51.284 ms
+ptxas info    : Compiling entry function '_ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main19gemv_warp_row2_occ5ENS_11KernelLayerEPKN9phase_lab7ComplexEPS2_' for 'sm_90'
+ptxas info    : Function properties for _ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main19gemv_warp_row2_occ5ENS_11KernelLayerEPKN9phase_lab7ComplexEPS2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 46 registers, used 0 barriers
+ptxas info    : Compile time = 43.802 ms
+ptxas info    : Compiling entry function '_ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main14gemv_warp_vec4ENS_11KernelLayerEPKN9phase_lab7ComplexEPS2_' for 'sm_90'
+ptxas info    : Function properties for _ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main14gemv_warp_vec4ENS_11KernelLayerEPKN9phase_lab7ComplexEPS2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, used 0 barriers
+ptxas info    : Compile time = 101.786 ms
+ptxas info    : Compiling entry function '_ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main16gemv_warp_scalarENS_11KernelLayerEPKN9phase_lab7ComplexEPS2_' for 'sm_90'
+ptxas info    : Function properties for _ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main16gemv_warp_scalarENS_11KernelLayerEPKN9phase_lab7ComplexEPS2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 45 registers, used 0 barriers
+ptxas info    : Compile time = 23.701 ms
+ptxas info    : Compiling entry function '_ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main15gemv_row_scalarENS_11KernelLayerEPKN9phase_lab7ComplexEPS2_' for 'sm_90'
+ptxas info    : Function properties for _ZN42_GLOBAL__N__96b7ff66_13_phase_gemv_cu_main15gemv_row_scalarENS_11KernelLayerEPKN9phase_lab7ComplexEPS2_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 39 registers, used 0 barriers
+ptxas info    : Compile time = 22.235 ms
